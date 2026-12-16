@@ -23,6 +23,6 @@
   <text x="94" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="35" font-weight="800" fill="#08111f">S</text>
   <text x="142" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#93c5fd">WINDOWS · C# · CEF / CDP</text>
   <text x="64" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="1" fill="#f8fafc">STEAM STUDIO</text>
-  <text x="66" y="227" font-family="'Segoe UI', Arial, sans-serif" font-size="23" fill="#cbd5e1">Фон, обложки и интерфейс библиотеки Steam. Без патча файлов клиента.</text>
+  <text x="66" y="227" font-family="'Segoe UI', Arial, sans-serif" font-size="23" fill="#cbd5e1">Фон, обложки и интерфейс библиотеки Steam. Файлы клиента остаются на месте.</text>
   <text x="66" y="264" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#7dd3fc">.NET Framework 4.8  ·  MIT</text>
 </svg>
